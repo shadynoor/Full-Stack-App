@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>White Cubes</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="White Cubes" name="keywords" />
+    <meta content="White Cubes" name="description" />
+    <meta content="White Cubes" name="title" />
+
+    <meta property="og:title" content="White Cubes" />
+    <meta property="og:description" content="White Cubes" />
+    <meta property="og:image" content="img/logo-white.png" />
+    <meta property="og:url" content="https://whitecubes.com.sa/" />
+
+    <meta name="twitter:title" content="White Cubes" />
+    <meta name="twitter:description" content="White Cubes" />
+    <meta name="twitter:image" content="img/logo-white.png" />
+    <meta name="twitter:url" content="https://whitecubes.com.sa/" />
+
+    <!-- Favicons -->
+    <link href="img/favicon.ico" rel="icon" />
+    <!--<link href="img/apple-touch-icon.png" rel="apple-touch-icon" /> -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS File -->
+    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Libraries CSS Files -->
+    <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Main Stylesheet File -->
+    <link href="css/style.css" rel="stylesheet" />
+    <style>
+      #intro {
+        height: 100vh;
+        @media (max-width: 991px) {
+          height: 50vh;
+        }
+      }
+      #intro .carousel-fade .carousel-inner .active,
+      #intro
+        .carousel-fade
+        .carousel-inner
+        .carousel-item-next.carousel-item-left,
+      #intro
+        .carousel-fade
+        .carousel-inner
+        .carousel-item-prev.carousel-item-right {
+        height: 100vh;
+        @media (max-width: 991px) {
+          height: 50vh;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!--==========================
+    Header
+  ============================-->
+    <header id="header">
+      <div class="container-fluid">
+        <div id="logo" class="pull-left">
+          <h1>
+            <img class="logo-before-scroll" src="img/logo-white.png" alt="" />
+          </h1>
+        </div>
+        <nav id="nav-menu-container">
+          <ul class="nav-menu in-ar">
+            <li class="menu-active"><a href="files.html">الملفات</a></li>
+            <li><a href="blogs.html">المقالات</a></li>
+            <li><a href="index.html#contact">تواصل معنا</a></li>
+            <li><a href="index.html#testimonials">عنا</a></li>
+            <li><a href="index.html#structure">الهيكل التنظيمي</a></li>
+            <li><a href="index.html#clients">اعمالنا</a></li>
+            <li><a href="index.html#portfolio">عملائنا</a></li>
+            <li><a href="index.html#facts">ارقامنا</a></li>
+            <li><a href="index.html#about-section">خدمتنا</a></li>
+            <li><a href="index.html#intro">الرئيسية</a></li>
+          </ul>
+
+          <ul class="nav-menu in-en">
+            <li class="menu-active"><a href="files.html">Files</a></li>
+            <li><a href="blogs.html">Articles</a></li>
+            <li><a href="index.html#contact">Contact us</a></li>
+            <li><a href="index.html#testimonials"> About us</a></li>
+            <li><a href="index.html#structure">Organization Structure</a></li>
+            <li><a href="index.html#clients">Our Works</a></li>
+            <li><a href="index.html#portfolio">Our Clients</a></li>
+            <li><a href="index.html#facts"> Our Numbers</a></li>
+            <li><a href="index.html#about-section">Our Services</a></li>
+            <li><a href="index.html#intro">Home</a></li>
+          </ul>
+
+          <button
+            class="align-items-center justify-content-start gap-2 d-none d-lg-flex"
+            id="changeLang1"
+          >
+            <i class="fa fa-globe"></i>
+            <span class="lang-en">En</span>
+            <span class="lang-ar">Ar</span>
+          </button>
+        </nav>
+
+        <button
+          class="align-items-center justify-content-start gap-2 d-flex d-lg-none"
+          id="changeLang2"
+        >
+          <i class="fa fa-globe"></i>
+          <span class="lang-en">En</span>
+          <span class="lang-ar">Ar</span>
+        </button>
+        <!-- #nav-menu-container -->
+      </div>
+    </header>
+    <!-- #header -->
+
+    <!--==========================
+    Intro Section
+  ============================-->
+    <section id="intro">
+      <div class="intro-container">
+        <div
+          id="introCarousel"
+          class="carousel slide carousel-fade"
+          data-ride="carousel"
+        >
+          <div class="carousel-inner" role="listbox">
+            <div class="carousel-item active">
+              <div class="carousel-background">
+                <img src="img/default-background.jpg" alt="" />
+              </div>
+              <div class="carousel-container">
+                <div class="carousel-content">
+                  <h2 class="in-ar">الملفات</h2>
+                  <h2 class="in-en">Files</h2>
+                  <a href="#table" class="btn-get-started scrollto in-ar"
+                    >عرض الملفات</a
+                  >
+                  <a href="#table" class="btn-get-started scrollto in-en"
+                    >Show Files</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- #intro -->
+
+    <main class="container my-5 py-5" id="table">
+      <table class="table table-striped border">
+        <thead>
+          <tr class="in-ar table-row">
+            <th scope="col" class="text-start">اسم الملف</th>
+            <th scope="col">تحميل</th>
+          </tr>
+          <tr class="in-en table-row">
+            <th scope="col" class="text-start">File name</th>
+            <th scope="col">Download</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </main>
+
+    <section id="contact" class="section-bg wow fadeInUp">
+      <div class="container">
+        <div class="section-header">
+          <h3 class="in-ar">تواصل معنا</h3>
+          <h3 class="in-en">Contact us</h3>
+        </div>
+
+        <div class="row contact-info">
+          <div class="col-md-4">
+            <div class="contact-address">
+              <i class="ion-ios-location-outline"></i>
+              <h3 class="in-ar">العنوان الرئيسي</h3>
+              <h3 class="in-en">Main Address</h3>
+              <address>
+                <strong class="in-ar">الرياض - مكتب الروضة - طريق خريص</strong>
+                <strong class="in-en">
+                  Riyadh - Al-Rawda Office - Khurais Road</strong
+                >
+              </address>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="contact-phone">
+              <i class="ion-ios-telephone-outline"></i>
+              <h3 class="in-ar">أرقام التواصل</h3>
+              <h3 class="in-en">Contact Numbers</h3>
+              <p>
+                <a href="tel:+966536035824" dir="ltr"
+                  ><strong>+966 53 603 5824</strong></a
+                >
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="contact-email">
+              <i class="ion-ios-email-outline"></i>
+              <h3 class="in-ar">البريد الالكتروني</h3>
+              <h3 class="in-en">Email</h3>
+              <p>
+                <a href="mailto:a.elyan@whitecubes.com.sa"
+                  ><strong>a.elyan@whitecubes.com.sa</strong></a
+                >
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 in-ar">
+            <div class="contact-address">
+              <i class="ion-ios-location-outline"></i>
+              <h3>العناوين</h3>
+              <address>جدة - حي السلامة - شارع صاري</address>
+              <address>الخبر– حي الجسر - طريق مجلس التعاون</address>
+              <address>تبوك - حي الريان - شارع عبد الرحمن بن محارب</address>
+              <address>عرعر - حي المساعدية - طريق الملك عبد العزيز</address>
+              <address>دبي - المنخول - طريق الشيخ خليفة بن زايد</address>
+              <address>أبو ظبي - شرق - شارع فاطمة بنت مبارك</address>
+            </div>
+          </div>
+
+          <div class="col-12 in-en">
+            <div class="contact-address">
+              <i class="ion-ios-location-outline"></i>
+              <h3>Addresses</h3>
+              <address>Jeddah - Al-Salamah District - Sari Street</address>
+              <address>Khobar - Al-Jisr District - King Fahd Road</address>
+              <address>
+                Tabuk - Al-Rayan District - Abdul Rahman Bin Muharib Street
+              </address>
+              <address>
+                Arar - Al-Musaidiyah District - King Abdulaziz Road
+              </address>
+              <address>
+                Dubai - Al Mankhool - Sheikh Khalifa Bin Zayed Road
+              </address>
+              <address>Abu Dhabi - East - Fatima Bint Mubarak Street</address>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6">
+            <div class="form h-100 in-ar">
+              <form
+                role="form"
+                class="d-flex flex-column h-100"
+                action="https://formbold.com/s/3Vy40"
+                method="POST"
+                id="contactForm"
+              >
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="الاسم"
+                  name="name"
+                />
+                <div class="d-flex gap-3 mt-4">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="بريدك الالكتروني"
+                    name="email"
+                  />
+                  <input
+                    type="number"
+                    class="form-control"
+                    placeholder="رقم الهاتف"
+                    name="phone"
+                  />
+                </div>
+                <input
+                  type="text"
+                  class="form-control mt-4"
+                  placeholder="عنوان الرسالة"
+                  name="subject"
+                />
+                <textarea
+                  name="message"
+                  class="form-control mt-4 h-100"
+                  placeholder="اكتب رسالتك هنا"
+                ></textarea>
+                <button id="contactSubmit" type="submit" class="mt-4 mb-2">
+                  <span>ارسال</span>
+                </button>
+              </form>
+            </div>
+
+            <div class="form h-100 in-en">
+              <form
+                role="form"
+                class="d-flex flex-column h-100"
+                action="https://formbold.com/s/3Vy40"
+                method="POST"
+                id="contactForm"
+              >
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Your name"
+                  name="name"
+                />
+                <div class="d-flex gap-3 mt-4">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Your email"
+                    name="email"
+                  />
+                  <input
+                    type="number"
+                    class="form-control"
+                    placeholder="Your phone"
+                    name="phone"
+                  />
+                </div>
+                <input
+                  type="text"
+                  class="form-control mt-4"
+                  placeholder="Subject"
+                  name="subject"
+                />
+                <textarea
+                  name="message"
+                  class="form-control mt-4 h-100"
+                  placeholder="Write your message here"
+                ></textarea>
+                <button id="contactSubmit" type="submit" class="mt-4 mb-2">
+                  <span>Send</span>
+                </button>
+              </form>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3623.992874830862!2d46.782296684999714!3d24.72712488411693!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDQzJzM3LjciTiA0NsKwNDYnNDguNCJF!5e0!3m2!1sar!2seg!4v1741182740978!5m2!1sar!2seg"
+              width="100%"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--==========================
+    Footer
+  ============================-->
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div
+              class="col-12 footer-info d-flex justify-content-center align-items-center flex-column m-0"
+            >
+              <h3>
+                <img
+                  loading="lazy"
+                  src="img/logo-white.png"
+                  class="footer-logo"
+                  alt="image"
+                />
+              </h3>
+
+              <h4>
+                All
+                <i class="fa fa-copyright" aria-hidden="true"></i> Copyrights
+                reserved to PWP Marketing Agency
+              </h4>
+
+              <div class="social">
+                <a href=""><i class="fa fa-twitter"></i></a>
+                <a href=""><i class="fa fa-facebook"></i></a>
+                <a href=""><i class="fa fa-google-plus"></i></a>
+                <a href=""><i class="fa fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- #footer -->
+
+    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+    <!-- Uncomment below i you want to use a preloader -->
+    <div id="preloader">
+      <img src="img/white.gif" alt="logo" />
+    </div>
+
+    <script>
+      // API
+
+      let articles = [];
+      let files = [
+        {
+          id: "29",
+          filename: "test.png",
+          filepath: "../uploads/test.svg",
+        },
+      ];
+
+      const tableBody = document.querySelector("tbody");
+      const currnetLangg = localStorage.getItem("lang");
+
+      fetch("./admin/api/get_files.php")
+        .then((response) => response.json())
+        .then((data) => {
+          data.forEach((file) => {
+            tableBody.innerHTML += `
+          <tr>
+            <td class="text-start">${file.filename.split(".")[0]}</td>
+            <td>
+              <a
+                class="btn btn-primary btn-sm"
+                href="./admin/${file.filepath}"
+                download=""
+                >${currnetLangg == "ar" ? "تحميل" : "Download"}</a
+              >
+            </td>
+          </tr>
+        `;
+          });
+        })
+        .catch((error) => console.error(error));
+    </script>
+
+    <!-- JavaScript Libraries -->
+    <script src="lib/jquery/jquery.min.js"></script>
+    <script src="lib/jquery/jquery-migrate.min.js"></script>
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/superfish/hoverIntent.js"></script>
+    <script src="lib/superfish/superfish.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/touchSwipe/jquery.touchSwipe.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,3091 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <script>
+      const metaTwitterUrl = document.createElement("meta");
+      metaTwitterUrl.name = "twitter:url";
+      metaTwitterUrl.content = window.location.href;
+      document.head.appendChild(metaTwitterUrl);
+
+      const metaRobots = document.createElement("meta");
+      metaRobots.name = "robots";
+      metaRobots.content = "index, follow";
+      document.head.appendChild(metaRobots);
+
+      const metaCanonical = document.createElement("link");
+      metaCanonical.rel = "canonical";
+      metaCanonical.href = window.location.href;
+      document.head.appendChild(metaCanonical);
+
+      const metaViewport = document.createElement("meta");
+      metaViewport.name = "viewport";
+      metaViewport.content = "width=device-width, initial-scale=1.0";
+      document.head.appendChild(metaViewport);
+
+      const metaCharset = document.createElement("meta");
+      metaCharset.charset = "UTF-8";
+      document.head.appendChild(metaCharset);
+
+      const metaHttpEquiv = document.createElement("meta");
+      metaHttpEquiv.httpEquiv = "X-UA-Compatible";
+      metaHttpEquiv.content = "ie=edge";
+      document.head.appendChild(metaHttpEquiv);
+
+      const metaAuthor = document.createElement("meta");
+      metaAuthor.name = "author";
+      metaAuthor.content = "White Cubes";
+      document.head.appendChild(metaAuthor);
+
+      const metaName = document.createElement("meta");
+      metaName.name = "name";
+      metaName.content = "White Cubes";
+      document.head.appendChild(metaName);
+
+      const metaTwitterCard = document.createElement("meta");
+      metaTwitterCard.name = "twitter:card";
+      metaTwitterCard.content = "summary_large_image";
+      document.head.appendChild(metaTwitterCard);
+
+      const metaTwitterSite = document.createElement("meta");
+      metaTwitterSite.name = "twitter:site";
+      metaTwitterSite.content = "@whitecubes";
+      document.head.appendChild(metaTwitterSite);
+
+      const metaTwitterCreator = document.createElement("meta");
+      metaTwitterCreator.name = "twitter:creator";
+      metaTwitterCreator.content = "@whitecubes";
+      document.head.appendChild(metaTwitterCreator);
+
+      const metaTwitterImageAlt = document.createElement("meta");
+      metaTwitterImageAlt.name = "twitter:image:alt";
+      metaTwitterImageAlt.content = "White Cubes";
+      document.head.appendChild(metaTwitterImageAlt);
+
+      const metaOgType = document.createElement("meta");
+      metaOgType.property = "og:type";
+      metaOgType.content = "article";
+      document.head.appendChild(metaOgType);
+
+      const metaOgLocale = document.createElement("meta");
+      metaOgLocale.property = "og:locale";
+      metaOgLocale.content = "ar_SA";
+      document.head.appendChild(metaOgLocale);
+    </script>
+    <meta charset="utf-8" />
+    <title>المكعبات البيضاء | White Cubes</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="White Cubes" name="keywords" />
+    <meta content="White Cubes" name="description" />
+    <meta content="White Cubes" name="title" />
+
+    <meta property="og:title" content="White Cubes" />
+    <meta property="og:description" content="White Cubes" />
+    <meta property="og:image" content="img/logo-white.png" />
+    <meta property="og:url" content="https://whitecubes.com.sa/" />
+
+    <meta name="twitter:title" content="White Cubes" />
+    <meta name="twitter:description" content="White Cubes" />
+    <meta name="twitter:image" content="img/logo-white.png" />
+    <meta name="twitter:url" content="https://whitecubes.com.sa/" />
+
+    <!-- Favicons -->
+    <link href="img/favicon.ico" rel="icon" />
+    <!--<link href="img/apple-touch-icon.png" rel="apple-touch-icon" /> -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS File -->
+    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Libraries CSS Files -->
+    <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Main Stylesheet File -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!--==========================
+    Header
+  ============================-->
+    <header id="header">
+      <div class="container-fluid">
+        <div id="logo" class="pull-left">
+          <h1>
+            <img
+              class="logo-before-scroll"
+              src="img/logo-white.png"
+              alt="image"
+            />
+          </h1>
+          <!-- <h1><img loading="lazy" class="logo-after-scroll" src="img/logo-white.png" alt="image" /></h1> -->
+          <!-- Uncomment below if you prefer to use an image logo -->
+          <!-- <a href="#intro"><img loading="lazy" src="img/logo.png" alt="image" title="" /></a>-->
+        </div>
+        <nav id="nav-menu-container">
+          <ul class="nav-menu in-ar">
+            <li><a href="files.html">الملفات</a></li>
+            <li><a href="blogs.html">المقالات</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+            <li><a href="#testimonials">عن الشركة</a></li>
+            <li><a href="#structure">الهيكل التنظيمي</a></li>
+            <li><a href="#clients">بعض اعمالنا</a></li>
+            <li><a href="#portfolio">عملائنا</a></li>
+            <li><a href="#facts">ارقامنا</a></li>
+            <li><a href="#about-section">خدمتنا</a></li>
+            <li class="menu-active"><a href="#intro">الرئيسية</a></li>
+          </ul>
+
+          <ul class="nav-menu in-en">
+            <li><a href="files.html">Files</a></li>
+            <li><a href="blogs.html">Articles</a></li>
+            <li><a href="#contact">Contact us</a></li>
+            <li><a href="#testimonials"> About us</a></li>
+            <li><a href="#structure">Organization Structure</a></li>
+            <li><a href="#clients">Our Works</a></li>
+            <li><a href="#portfolio">Our Clients</a></li>
+            <li><a href="#facts"> Our Numbers</a></li>
+            <li><a href="#about-section">Our Services</a></li>
+            <li class="menu-active"><a href="#intro">Home</a></li>
+          </ul>
+
+          <button
+            class="align-items-center justify-content-start gap-2 d-none d-lg-flex"
+            id="changeLang1"
+          >
+            <i class="fa fa-globe"></i>
+            <span class="lang-en">En</span>
+            <span class="lang-ar">Ar</span>
+          </button>
+        </nav>
+
+        <button
+          class="align-items-center justify-content-start gap-2 d-flex d-lg-none"
+          id="changeLang2"
+        >
+          <i class="fa fa-globe"></i>
+          <span class="lang-en">En</span>
+          <span class="lang-ar">Ar</span>
+        </button>
+        <!-- #nav-menu-container -->
+      </div>
+    </header>
+    <!-- #header -->
+    <!--==========================
+    Intro Section
+  ============================-->
+    <section id="intro" class="ar-intro">
+      <div class="intro-container">
+        <div
+          id="introCarousel"
+          class="carousel slide carousel-fade"
+          data-ride="carousel"
+        >
+          <div class="carousel-inner" role="listbox">
+            <div class="carousel-item active">
+              <!-- <video src="img/banner-website.mp4" autoplay loop muted></video> -->
+              <div style="padding: 56.25% 0 0 0; position: relative">
+                <iframe
+                  src="https://player.vimeo.com/video/1101299905?muted=1&autoplay=1&autopause=0&controls=0&loop=1&app_id=58479"
+                  frameborder="0"
+                  loading="lazy"
+                  allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+                  style="
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  title="banner-website"
+                ></iframe>
+              </div>
+              <div class="carousel-background"></div>
+              <div class="carousel-container">
+                <div class="carousel-content">
+                  <h2>لأنك تستحق الافضل</h2>
+                  <!-- <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                  </p> -->
+                  <a href="#about-section" class="btn-get-started scrollto"
+                    >تعرف علينا</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END #intro -->
+    <section id="intro" class="en-intro">
+      <div class="intro-container">
+        <div
+          id="introCarousel"
+          class="carousel slide carousel-fade"
+          data-ride="carousel"
+        >
+          <div class="carousel-inner" role="listbox">
+            <div class="carousel-item active">
+              <!-- <video src="img/banner-website.mp4" autoplay loop muted></video> -->
+              <div style="padding: 56.25% 0 0 0; position: relative">
+                <iframe
+                  src="https://player.vimeo.com/video/1101301649?muted=1&autoplay=1&autopause=0&controls=0&loop=1&app_id=58479"
+                  frameborder="0"
+                  loading="lazy"
+                  allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+                  style="
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  title="banner-website"
+                ></iframe>
+              </div>
+              <div class="carousel-background"></div>
+              <div class="carousel-container">
+                <div class="carousel-content">
+                  <h2>You deserve the best</h2>
+                  <!-- <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                  </p> -->
+                  <a href="#about-section" class="btn-get-started scrollto"
+                    >Explore More</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- #intro -->
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="exampleModalLabel">
+              <div class="in-ar">التقييم العقاري</div>
+              <div class="in-en">Real Estate Valuation</div>
+            </h2>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <h3 class="in-ar">
+              عادة ما تختلف عملية التقييم العقاري حسب الغرض من التقييم وأساس
+              القيمة وأسلوب التقييم. نحن نعمل على أنواع العقارات التالية:
+              العقارات السكنية، والتجارية، والإدارية، والمخططات والعقارات
+              المتخصصة مثل العقارات الصناعية والسياحية، والتعليمية، والصحية،
+              والزراعية.
+            </h3>
+            <h3 class="in-en">
+              The real estate appraisal process typically varies depending on
+              the purpose of the appraisal, the basis of value, and the
+              valuation method. We work on the following types of properties:
+              residential, commercial, administrative, planned, and specialized
+              properties such as industrial, tourism, educational, healthcare,
+              and agricultural properties.
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="exampleModal1"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="exampleModalLabel1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="exampleModalLabel1">
+              <div class="in-ar">تقييم الآلات والمعدات والبنية التحتية</div>
+              <div class="in-en">
+                Evaluation of machinery, equipment and infrastructure
+              </div>
+            </h2>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <h3 class="in-ar">
+              نتمتع بخبرة مميزة وفريق معتمد في خدمات تقييم الآلات والمعدات مثل
+              المركبات والأثاث والأجهزة والمعدات الثقيلة وخطوط الإنتاج.
+            </h3>
+            <h3 class="in-en">
+              We have a distinguished experience and a certified team in
+              evaluating machinery and equipment such as vehicles, furniture,
+              appliances, heavy equipment, and production lines.
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="exampleModal2"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="exampleModalLabel2"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="exampleModalLabel2">
+              <div class="in-ar">الدراسات</div>
+              <div class="in-en">Studies</div>
+            </h2>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <h3 class="in-ar">
+              خدمة الدراسات المالية <br />
+              خدمة دراسات الجدوى <br />
+              خدمة الدراسات الإدارية <br />
+              خدمة الدراسات العقارية <br />
+              فحص نافي للجهالة <br />
+              اندماج واستحواذ <br />
+              إدارة عملية التفاوض الاستثمارية
+            </h3>
+            <h3 class="in-en">
+              Financial Studies Service <br />
+              Feasibility Studies Service<br />
+              Administrative Studies Service <br />
+              Real Estate Studies Service <br />
+              Due Diligence <br />
+              Mergers and Acquisitions <br />
+              Investment Negotiation Process Management
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="exampleModal3"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="exampleModalLabel3"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="exampleModalLabel3">
+              <div class="in-ar">الاستشارات القانونية</div>
+              <div class="in-en">Legal Consultations</div>
+            </h2>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <h3 class="in-ar">
+              إعداد وصياغة ومراجعة الاتفاقيات التجارية، تأسيس وتسجيل الشركات
+              التجارية، تحويل المؤسسات الى شركات، تسجيل العلامات التجارية، تسجيل
+              الوكالات التجارية، تصفية الشركات، اعداد ومراجعة عقود النقل البري
+              والبحري والجوي.
+            </h3>
+            <h3 class="in-en">
+              Preparing, drafting, and reviewing commercial agreements,
+              establishing and registering commercial companies, converting
+              institutions into companies, registering trademarks, registering
+              commercial agencies, liquidating companies, preparing and
+              reviewing land, sea, and air transportation contracts.
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="c-section">
+        <h2 id="about-section" class="c-section__title text-center">
+          <span class="in-ar">خدمتنا</span>
+          <span class="in-en">Our service</span>
+        </h2>
+        <ul class="c-services">
+          <li
+            class="c-services__item text-right cursor-pointer"
+            data-toggle="modal"
+            data-target="#exampleModal"
+            role="button"
+          >
+            <img
+              src="img/خدماتنا/تقييم العقاري (2).webp"
+              alt="image"
+              class="img-fluid"
+            />
+
+            <h3 class="in-ar">التقييم العقاري</h3>
+            <h3 class="in-en">Real Estate Valuation</h3>
+          </li>
+
+          <li
+            class="c-services__item text-right cursor-pointer"
+            data-toggle="modal"
+            data-target="#exampleModal1"
+            role="button"
+          >
+            <img
+              src="img/خدماتنا/تقييم الالات.webp"
+              alt="image"
+              class="img-fluid"
+            />
+            <h3 class="in-ar">تقييم الآلات والمعدات والبنية التحتية</h3>
+            <h3 class="in-en">
+              Evaluation of machinery, equipment and infrastructure
+            </h3>
+          </li>
+
+          <li
+            class="c-services__item text-right cursor-pointer"
+            data-toggle="modal"
+            data-target="#exampleModal2"
+            role="button"
+          >
+            <img src="img/اقتصادي.webp" alt="image" class="img-fluid" />
+
+            <h3 class="in-ar">الدراسات</h3>
+            <h3 class="in-en">Studies</h3>
+          </li>
+
+          <li
+            class="c-services__item text-right cursor-pointer"
+            data-toggle="modal"
+            data-target="#exampleModal3"
+            role="button"
+          >
+            <img src="img/القانونية.webp" alt="image" class="img-fluid" />
+
+            <h3 class="in-ar">الاستشارات القانونية</h3>
+            <h3 class="in-en">Legal Consultations</h3>
+          </li>
+        </ul>
+      </section>
+
+      <!--==========================
+      About Us Section
+    ============================-->
+      <!-- <section id="about">
+        <div class="container">
+          <header class="section-header">
+            <h3>خدمتنا</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+          </header>
+
+          <div class="row about-cols">
+            <div class="col-md-4 wow fadeInUp">
+              <div class="about-col">
+                <div class="img">
+                  <img loading="lazy" src="img/خدماتنا/تقييم العقاري (2).png" alt="image" class="img-fluid" />
+                  <div class="icon">
+                    <i class="ion-ios-speedometer-outline"></i>
+                  </div>
+                </div>
+                <h2 class="title"><a href="#">التقييم العقاري</a></h2>
+                <p>
+                  نعمل على تقييم العقارات السكنية والتجارية والأراضي والمخططات
+                  والعقارات المتخصصة مثل العقارات التعليمية والصحية والفندقية
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s">
+              <div class="about-col">
+                <div class="img">
+                  <img loading="lazy" src="img/خدماتنا/تقييم الالات.png" alt="image" class="img-fluid" />
+                  <div class="icon"><i class="ion-ios-list-outline"></i></div>
+                </div>
+                <h2 class="title"><a href="#">تقييم الآلات والمعدات</a></h2>
+                <p>
+                  نتمتع بخبرة عميقة وفريق معتمد في خدمات تقييم الالات والمعدات
+                  التي تغطي العديد من أنواع المصانع والمنشآت الصناعية
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4 wow fadeInUp" data-wow-delay="0.2s">
+              <div class="about-col">
+                <div class="img">
+                  <img loading="lazy" src="img/خدماتنا/تغطية جغرافيه.png" alt="image" class="img-fluid" />
+                  <div class="icon"><i class="ion-ios-eye-outline"></i></div>
+                </div>
+                <h2 class="title"><a href="#">التغطية الجغرافية</a></h2>
+                <p>
+                  نغطي مناطق المملكة العربية السعودية ودول مجلس التعاون الخليجي
+                  والدول العربية والأوروبية وأمريكا واستراليا وافريقيا واسيا
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <!-- #about
+
+     ==========================
+      Services Section
+    ============================-->
+      <!-- <section id="services">
+        <div class="container">
+          <header class="section-header wow fadeInUp">
+            <h3>Services</h3>
+            <p>
+              Laudem latine persequeris id sed, ex fabulas delectus quo. No vel
+              partiendo abhorreant vituperatoribus, ad pro quaestio laboramus.
+              Ei ubique vivendum pro. At ius nisl accusam lorenta zanos
+              paradigno tridexa panatarel.
+            </p>
+          </header>
+
+          <div class="row">
+            <div
+              class="col-lg-4 col-md-6 box wow bounceInUp"
+              data-wow-duration="1.4s"
+            >
+              <div class="icon"><i class="ion-ios-analytics-outline"></i></div>
+              <h4 class="title"><a href="">Lorem Ipsum</a></h4>
+              <p class="description">
+                Voluptatum deleniti atque corrupti quos dolores et quas
+                molestias excepturi sint occaecati cupiditate non provident
+              </p>
+            </div>
+            <div
+              class="col-lg-4 col-md-6 box wow bounceInUp"
+              data-wow-duration="1.4s"
+            >
+              <div class="icon"><i class="ion-ios-bookmarks-outline"></i></div>
+              <h4 class="title"><a href="">Dolor Sitema</a></h4>
+              <p class="description">
+                Minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                aliquip ex ea commodo consequat tarad limino ata
+              </p>
+            </div>
+            <div
+              class="col-lg-4 col-md-6 box wow bounceInUp"
+              data-wow-duration="1.4s"
+            >
+              <div class="icon"><i class="ion-ios-paper-outline"></i></div>
+              <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>
+              <p class="description">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur
+              </p>
+            </div>
+            <div
+              class="col-lg-4 col-md-6 box wow bounceInUp"
+              data-wow-delay="0.1s"
+              data-wow-duration="1.4s"
+            >
+              <div class="icon">
+                <i class="ion-ios-speedometer-outline"></i>
+              </div>
+              <h4 class="title"><a href="">Magni Dolores</a></h4>
+              <p class="description">
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa
+                qui officia deserunt mollit anim id est laborum
+              </p>
+            </div>
+            <div
+              class="col-lg-4 col-md-6 box wow bounceInUp"
+              data-wow-delay="0.1s"
+              data-wow-duration="1.4s"
+            >
+              <div class="icon"><i class="ion-ios-barcode-outline"></i></div>
+              <h4 class="title"><a href="">Nemo Enim</a></h4>
+              <p class="description">
+                At vero eos et accusamus et iusto odio dignissimos ducimus qui
+                blanditiis praesentium voluptatum deleniti atque
+              </p>
+            </div>
+            <div
+              class="col-lg-4 col-md-6 box wow bounceInUp"
+              data-wow-delay="0.1s"
+              data-wow-duration="1.4s"
+            >
+              <div class="icon"><i class="ion-ios-people-outline"></i></div>
+              <h4 class="title"><a href="">Eiusmod Tempor</a></h4>
+              <p class="description">
+                Et harum quidem rerum facilis est et expedita distinctio. Nam
+                libero tempore, cum soluta nobis est eligendi
+              </p>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <!-- #services -->
+
+      <!--==========================
+      Call To Action Section
+    ============================-->
+      <!-- <section id="call-to-action" class="wow fadeIn">
+        <div class="container text-center">
+          <h3>Call To Action</h3>
+          <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse
+            cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+            cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum.
+          </p>
+          <a class="cta-btn" href="#">Call To Action</a>
+        </div>
+      </section> -->
+      <!-- #call-to-action -->
+
+      <!--==========================
+      Facts Section
+    ============================-->
+      <section id="facts" class="wow fadeIn">
+        <div class="container">
+          <header class="section-header">
+            <h3 class="in-ar">ارقامنا</h3>
+            <h3 class="in-en">Our numbers</h3>
+          </header>
+
+          <div class="row counters">
+            <div class="col-lg-4 col-6 text-center">
+              <span class="d-flex justify-content-center">
+                +
+                <span data-toggle="counter-up">10,000</span>
+              </span>
+              <p class="in-ar">عميل</p>
+              <p class="in-en">Client</p>
+            </div>
+
+            <div class="col-lg-4 col-6 text-center">
+              <span class="d-flex justify-content-center">
+                +
+                <span data-toggle="counter-up">50</span>
+              </span>
+              <p class="in-ar">موظف</p>
+              <p class="in-en">Employee</p>
+            </div>
+
+            <div class="col-lg-4 col-12 text-center">
+              <span class="d-flex justify-content-center">
+                +
+                <span data-toggle="counter-up">500,000</span>
+              </span>
+              <p class="in-ar">ساعات خبرة</p>
+              <p class="in-en">Experience hours</p>
+            </div>
+          </div>
+          <!-- 
+          <div class="facts-img">
+            <img loading="lazy" src="img/facts-img.png" alt="image" class="img-fluid" />
+          </div> -->
+        </div>
+      </section>
+      <!-- #facts -->
+
+      <!--==========================
+      Portfolio Section
+    ============================-->
+      <section id="portfolio" class="section-bg bg-white">
+        <div class="container">
+          <header class="section-header">
+            <h3 class="section-title in-ar">عملائنا</h3>
+            <h3 class="section-title in-en">Our clients</h3>
+          </header>
+
+          <div class="row">
+            <div class="col-lg-12">
+              <ul id="portfolio-flters">
+                <li data-filter="*" class="filter-active in-ar inline-block">
+                  الكل
+                </li>
+                <li data-filter="*" class="filter-active in-en inline-block">
+                  All
+                </li>
+                <li data-filter=".filter-gov" class="in-ar inline-block">
+                  الصندوق وشركاته
+                </li>
+                <li data-filter=".filter-gov" class="in-en inline-block">
+                  Public Investment Fund
+                </li>
+                <li data-filter=".filter-app" class="in-ar inline-block">
+                  الصناديق الحكومية
+                </li>
+                <li data-filter=".filter-app" class="in-en inline-block">
+                  Government Funds
+                </li>
+                <li data-filter=".filter-card" class="in-ar inline-block">
+                  الصناديق العقارية
+                </li>
+                <li data-filter=".filter-card" class="in-en inline-block">
+                  Real Estate Funds
+                </li>
+                <li data-filter=".filter-web" class="in-ar inline-block">
+                  الوزارات و الهيئات الحكومية
+                </li>
+                <li data-filter=".filter-web" class="in-en inline-block">
+                  Ministries and government authorities
+                </li>
+                <li data-filter=".filter-comp" class="in-ar inline-block">
+                  شركات مدرجة
+                </li>
+                <li data-filter=".filter-comp" class="in-en inline-block">
+                  Listed companies
+                </li>
+                <li data-filter=".filter-bank" class="in-ar inline-block">
+                  البنوك
+                </li>
+                <li data-filter=".filter-bank" class="in-en inline-block">
+                  Banks
+                </li>
+                <li data-filter=".filter-money" class="in-ar inline-block">
+                  الشركات المالية
+                </li>
+                <li data-filter=".filter-money" class="in-en inline-block">
+                  Financial companies
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="row">
+            <div
+              class="col-lg-12 d-flex justify-content-center align-items-center show-more"
+            >
+              <span class="in-ar">عرض المزيد</span>
+              <span class="in-en">Show more</span>
+            </div>
+          </div>
+
+          <div class="row portfolio-container">
+            <!-- GOV -->
+
+
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/1.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+<div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/nu11.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الصندوق و شركاته.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/rua.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/sami.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/safe.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/sirc.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/up.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-gov">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/botique.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <!-- GOV -->
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-solo">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    loading="lazy"
+                    src="img/new/ynb.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <!-- First Filter -->
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-app">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    loading="lazy"
+                    src="img/1/6.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-app">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/77.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-app">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/8.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-app">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/2.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <!-- <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-app">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/4.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div> -->
+
+            <!-- <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-app">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/5.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div> -->
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.2s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/jadwa-rate.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.2s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الصناديق العقارية (2).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.2s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الصناديق العقارية (3).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.2s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الصناديق العقارية.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.2s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/reit.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            
+
+            
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.2s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/deraya.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            
+
+            <!-- <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/10.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-card">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/11.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-card">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/12.jpeg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/13.jpeg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/14.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/2.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/3.jpeg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/4.jpeg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/5.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/6.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/7.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/2/8.gif"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div> -->
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/6.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-card"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/15.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            
+
+<div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/h11.svg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/tar.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الوزارات و الهيئات الحكومية (2).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الوزارات و الهيئات الحكومية.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/1/7.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/sar.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-web">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/maw.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <!-- <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/1 (1).jfif"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/10.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/11.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/12.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/14.svg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/17.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/18.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/19.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/20.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/22.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/24.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/25.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/26.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/3.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/4.gif"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/5.gif"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/7.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/8.svg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-web"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/9.jfif"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div> -->
+
+            
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (10).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (11).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (12).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (2).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (3).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (4).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (5).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (6).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (7).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (8).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-money">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/الشركات المالية (9).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/stc.webp"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/شركات مدرجة (2).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/شركات مدرجة (4).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/شركات مدرجة (3).png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp">
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/شركات مدرجة.png"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/naj.jpg"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/uacc-logo.jpg"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/north.svg"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/first.png"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/jaz.png"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/4/17.png"
+                    class="img-fluid"
+                    alt="17"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/sav.svg"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/4/12.jpg"
+                    class="img-fluid"
+                    alt="12"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/4/11.jpeg"
+                    class="img-fluid"
+                    alt="11"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/sdc.png"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/waf.jpg"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/fip.png"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-comp"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/new/tab.png"
+                    class="img-fluid"
+                    alt="1"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/1.png"
+                    class="img-fluid"
+                    alt="9"
+                    style="width: 300px; height: 300px;"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/البنوك (2).png"
+                    class="img-fluid"
+                    alt="9"
+                    style="width: 300px; height: 300px;"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/البنوك (3).png"
+                    class="img-fluid"
+                    alt="9"
+                    style="width: 300px; height: 300px;"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/البنوك (4).png"
+                    class="img-fluid"
+                    alt="9"
+                    style="width: 300px; height: 300px;"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/newLogos/البنوك.png"
+                    class="img-fluid"
+                    alt="9"
+                    style="width: 300px; height: 300px;"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/11.jpg"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/2.png"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/3/21.jpg"
+                    class="img-fluid"
+                    alt="image"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/3.png"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/4.jpg"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/5.webp"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/6.png"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/7.png"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+
+           
+
+            <div
+              class="col-lg-3 col-md-4 col-6 portfolio-item filter-bank"
+              data-wow-delay="0.1s"
+            >
+              <div class="portfolio-wrap">
+                <figure>
+                  <img
+                    loading="lazy"
+                    src="img/5/9.svg"
+                    class="img-fluid"
+                    alt="9"
+                  />
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #portfolio -->
+
+      <!--==========================
+      Clients Section
+    ============================-->
+      <section id="clients" class="wow fadeInUp" dir="ltr">
+        <div class="container">
+          <header class="section-header mb-5">
+            <h3 class="in-ar">بعض اعمالنا</h3>
+            <h3 class="in-en">Our work</h3>
+          </header>
+
+          <!-- <div
+            class="img-wrapper d-flex justify-content-center align-items-center w-100 h-100 mt-4"
+          >
+            <img
+              src="img/work-mob-ar.webp"
+              alt="structure"
+              class="w-100 h-auto in-ar d-block d-md-none"
+              loading="lazy"
+            />
+            <img
+              src="img/work-mob-en.webp"
+              alt="structure"
+              class="w-100 h-auto in-en d-block d-md-none"
+              loading="lazy"
+            />
+            <img
+              src="img/work-web-ar.webp"
+              alt="structure"
+              class="w-100 h-auto in-ar d-md-block d-none"
+              loading="lazy"
+            />
+            <img
+              src="img/work-web-en.webp"
+              alt="structure"
+              class="w-100 h-auto in-en d-md-block d-none"
+              loading="lazy"
+            />
+          </div> -->
+
+          <div class="owl-carousel clients-carousel">
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+               صندوق الاستثمارات العامة، شركة رؤى الحرم المكي، رؤى المدينة القابضة <br>
+مشروع وسط الرياض، مشروع شمال الرياض، شركة أبتاون جدة، مجموعة بوتيك <br> 
+(SAMI) الشركة السعودية للصناعات العسكرية  <br>
+(SAFE) الشركة الوطنية للخدمات الأمنية  <br>
+(SIRC) الشركة السعودية الاستثمارية لإعادة التدوير  <br>
+              </h3>
+              <h3 class="in-en">
+                Public Investment Fund: Rou'a Al Haram Company, Rua Al Madinah Holding, Riyadh
+                Central Project, North Riyadh Project, Saudi Arabian Military
+                Industries Company (SAMI), National Security Services Company
+                (SAFE), Saudi Investment and Recycling Company (SIRC), Uptown
+                Jeddah Company, Boutique Group.
+              </h3>
+            </div>
+
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+                <ul class="m-auto">
+                  <li class="mb-4">الهيئة الملكية للجبيل وينبع</li>
+                  <li class="mb-4">صندوق التنمية العقاري</li>
+                  <li class="mb-4">صندوق التنمية الزراعية</li>
+                  <li class="mb-4">صندوق التنمية الصناعي</li>
+                </ul>
+              </h3>
+              <h3 class="in-en">
+                <ul class="m-auto">
+                  <li class="mb-4">Royal Commission for Jubail and Yanbu</li>
+                  <li class="mb-4">Real Estate Development Fund</li>
+                  <li class="mb-4">Agricultural Development Fund</li>
+                  <li class="mb-4">Industrial Development Fund</li>
+                </ul>
+              </h3>
+            </div>
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+                <ul>
+                  <li class="mb-4">
+                    الهيئة العامة للولاية على أموال القاصرين ومن في حكمهم
+                  </li>
+                  <li class="mb-4">الهيئة العامة للأوقاف</li>
+                  <li class="mb-4">شركة تطوير التعليم القابضة (tatweer)</li>
+                </ul>
+              </h3>
+              <h3 class="in-en">
+                <ul>
+                  <li class="mb-4">
+                    General Authority for the Guardianship of Minors’ Funds and
+                    the Like
+                  </li>
+                  <li class="mb-4">General Authority for Awqaf</li>
+                  <li class="mb-4">Tatweer Education Holding Company</li>
+                </ul>
+              </h3>
+            </div>
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+                صناديق ريت: مثل جدوى ريت السعودية، الحرمين ريت، الخبير ريت،
+                المعذر ريت، مشاركة ريت، ملكية ريت، مفك ريت، الراجحي ريت.
+              </h3>
+              <h3 class="in-en">
+                REITs: such as Jadwa REIT Saudi Arabia, Al Haramain REIT, Al
+                Khair REIT, Al Moather REIT, Musharaka REIT, Mulkia REIT,
+                Mufakir REIT, Al Rajhi REIT.
+              </h3>
+            </div>
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+                <ul>
+                  <li class="mb-4">صندوق التعليم العالي</li>
+                  <li class="mb-4">وزارة العدل</li>
+                  <li class="mb-4">الخطوط الحديدية السعودية (SAR)</li>
+                  <li class="mb-4">شركة الاتصالات السعودية (STC)</li>
+                  <li class="mb-4">الهيئة العامة للموانئ</li>
+                </ul>
+              </h3>
+              <h3 class="in-en">
+                <ul>
+                  <li class="mb-4">Higher Education Fund</li>
+                  <li class="mb-4">Ministry of Justice</li>
+                  <li class="mb-4">Saudi Railway Company (SAR)</li>
+                  <li class="mb-4">Saudi Telecom Company (STC)</li>
+                  <li class="mb-4">General Authority for Ports</li>
+                </ul>
+              </h3>
+            </div>
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+                الشركات المدرجة: أسمنت ام القرى، أسمنت نجران، أسمنت المنطقة
+                الشمالية، المطاحن الأولى، جازادكو، المراعي، الشركة الوطنية
+                للتنمية الزراعية (Nadec)
+              </h3>
+              <h3 class="in-en">
+                Listed companies: Umm Al-Qura Cement, Najran Cement, Northern
+                Region Cement, First Mills, Jazadco, Almarai, National
+                Agricultural Development Company (Nadec)
+              </h3>
+            </div>
+            <div class="testimonial-item">
+              <h3 class="in-ar">
+                <ul>
+                  <li class="mb-4">
+                    جميع البنوك المحلية والخليجية والدولية داخل المملكة العربية
+                    السعودية
+                  </li>
+                  <li class="mb-4">
+                    تم القيام بأعمال تقييم في جميع دول مجلس التعاون الخليجي
+                  </li>
+                </ul>
+              </h3>
+              <h3 class="in-en">
+                <ul>
+                  <li class="mb-4">
+                    All local, Gulf, and international banks within the Kingdom
+                    of Saudi Arabia
+                  </li>
+                  <li class="mb-4">
+                    Valuation services have been carried out in all GCC
+                    countries
+                  </li>
+                </ul>
+              </h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #clients -->
+
+      <section id="structure" class="wow fadeInUp">
+        <header class="section-header mt-4">
+          <h3 class="in-ar">الهيكل التنظيمي</h3>
+          <h3 class="in-en">Organizational Structure</h3>
+        </header>
+
+        <div
+          class="img-wrapper d-flex justify-content-center align-items-center w-100 h-100 mt-4"
+        >
+          <img
+            src="img/structure.webp"
+            alt="structure"
+            class="w-100 h-auto in-ar"
+            loading="lazy"
+          />
+          <img
+            src="img/structure-en.webp"
+            alt="structure"
+            class="w-100 h-auto in-en"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!--==========================
+      Clients Section
+    ============================-->
+      <section
+        id="testimonials"
+        class="wow fadeInUp position-relative"
+        dir="ltr"
+      >
+        <div class="floating-img">
+          <img loading="lazy" src="img/floating-img.svg" alt="image" />
+        </div>
+        <div class="container">
+          <header class="section-header">
+            <h3 class="in-ar">عن الشركة</h3>
+            <h3 class="in-en">About us</h3>
+          </header>
+
+          <div class="owl-carousel testimonials-carousel">
+            <div class="testimonial-item">
+              <h3 class="in-ar">رسالتنا</h3>
+              <h3 class="in-en">Our Message</h3>
+              <p dir="auto" class="in-ar">
+                <img
+                  src="img/quote-sign-left.png"
+                  class="quote-sign-left"
+                  alt="image"
+                />
+                شركة المكعبات البيضاء للاستشارات المهنية بصفتنا ملتزمون بقيمتنا
+                الممتازة لخدمة العملاء، فأننا نهتم بالعمل الجماعي والمعايير
+                الأخلاقية العالية ونقدم خدمات مهنية رائدة لعملائنا باتباعنا
+                معايير مجلس التقييم الدولي (IVSC) وتوجيهات الهيئة السعودية
+                للمقيمين المعتمدين (TAQEEM)
+                <img
+                  src="img/quote-sign-right.png"
+                  class="quote-sign-right"
+                  alt="image"
+                />
+              </p>
+              <p dir="auto" class="in-en">
+                <img
+                  src="img/quote-sign-left.png"
+                  class="quote-sign-left"
+                  alt="image"
+                />
+                As a company committed to our values ​​of excellent customer
+                service, we emphasize teamwork and high ethical standards. We
+                provide leading professional services to our clients by adhering
+                to the standards of the International Valuation Council (IVSC)
+                and the guidelines of the Saudi Authority for Accredited Valuers
+                (TAQEEM).
+                <img
+                  src="img/quote-sign-right.png"
+                  class="quote-sign-right"
+                  alt="image"
+                />
+              </p>
+            </div>
+
+            <div class="testimonial-item">
+              <h3 class="in-ar">رؤيتنا</h3>
+              <h3 class="in-en">Our Vision</h3>
+              <p dir="auto" class="in-ar">
+                <img
+                  src="img/quote-sign-left.png"
+                  class="quote-sign-left"
+                  alt="image"
+                />
+                مـهـمـــة شــركــــة الـمكــعـبــــات البـيـضـــاء للاستشارات
+                المهنية هي تقديم معرفتنا وعلمنا وخبراتنا والخدمات الاستشارية
+                المهنية في جميع مناطق المملكة العربية السعودية لتمكين عملائنا من
+                تحقيق أقصى استفادة من ممتلكاتهم، لذلك نساعـدهم على تحقيق أهدافهم
+                وإشباع رغباتهم، نحن نهدف إلى أن نكون مستشار التقييم الأفضل في
+                المنطقة من خلال توجيه خدمة مفيدة لعملائنا بالإضافة إلى ذلك نحن
+                ملتزمون بتقديم استراتيجيات دقيقة وفعالة كخدمات استشارية من أجل
+                أن نقدم لعملائنا مجموعة واسعة من الخدمات الاستشارية لاستثماراتهم
+                الحالية والمستقبلية.
+                <img
+                  src="img/quote-sign-right.png"
+                  class="quote-sign-right"
+                  alt="image"
+                />
+              </p>
+              <p dir="auto" class="in-en">
+                <img
+                  src="img/quote-sign-left.png"
+                  class="quote-sign-left"
+                  alt="image"
+                />
+                The mission of White Cubes Professional Consulting Company is to
+                provide our knowledge, expertise, experience, and professional
+                consulting services throughout the Kingdom of Saudi Arabia to
+                enable our clients to maximize the value of their properties. We
+                help them achieve their goals and satisfy their desires. We aim
+                to be the best valuation consultant in the region by providing a
+                helpful service to our clients. Furthermore, we are committed to
+                providing accurate and effective strategies as advisory services
+                to provide our clients with a wide range of advisory services
+                for their current and future investments.
+                <img
+                  src="img/quote-sign-right.png"
+                  class="quote-sign-right"
+                  alt="image"
+                />
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #testimonials -->
+
+      <!--==========================
+      Team Section
+    ============================-->
+      <!-- <section id="team" class="position-relative">
+        <div class="floating-img-rev">
+          <img loading="lazy" src="img/floating-img.svg" alt="image" />
+        </div>
+        <div class="container">
+          <div class="section-header wow fadeInUp">
+            <h3>Team</h3>
+            <p>
+              Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+              accusantium doloremque
+            </p>
+          </div>
+
+          <div class="row">
+            <div class="col-lg-3 col-md-6 wow fadeInUp">
+              <div class="member">
+                <img loading="lazy" src="img/team-1.jpg" class="img-fluid" alt="image" />
+                <div class="member-info">
+                  <div class="member-info-content">
+                    <h4>Walter White</h4>
+                    <span>Chief Executive Officer</span>
+                    <div class="social">
+                      <a href=""><i class="fa fa-twitter"></i></a>
+                      <a href=""><i class="fa fa-facebook"></i></a>
+                      <a href=""><i class="fa fa-google-plus"></i></a>
+                      <a href=""><i class="fa fa-linkedin"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+              <div class="member">
+                <img loading="lazy" src="img/team-2.jpg" class="img-fluid" alt="image" />
+                <div class="member-info">
+                  <div class="member-info-content">
+                    <h4>Sarah Jhonson</h4>
+                    <span>Product Manager</span>
+                    <div class="social">
+                      <a href=""><i class="fa fa-twitter"></i></a>
+                      <a href=""><i class="fa fa-facebook"></i></a>
+                      <a href=""><i class="fa fa-google-plus"></i></a>
+                      <a href=""><i class="fa fa-linkedin"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+              <div class="member">
+                <img loading="lazy" src="img/team-3.jpg" class="img-fluid" alt="image" />
+                <div class="member-info">
+                  <div class="member-info-content">
+                    <h4>William Anderson</h4>
+                    <span>CTO</span>
+                    <div class="social">
+                      <a href=""><i class="fa fa-twitter"></i></a>
+                      <a href=""><i class="fa fa-facebook"></i></a>
+                      <a href=""><i class="fa fa-google-plus"></i></a>
+                      <a href=""><i class="fa fa-linkedin"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+              <div class="member">
+                <img loading="lazy" src="img/team-4.jpg" class="img-fluid" alt="image" />
+                <div class="member-info">
+                  <div class="member-info-content">
+                    <h4>Amanda Jepson</h4>
+                    <span>Accountant</span>
+                    <div class="social">
+                      <a href=""><i class="fa fa-twitter"></i></a>
+                      <a href=""><i class="fa fa-facebook"></i></a>
+                      <a href=""><i class="fa fa-google-plus"></i></a>
+                      <a href=""><i class="fa fa-linkedin"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <!-- #team -->
+
+      <!--==========================
+      Contact Section
+    ============================-->
+      <section id="contact" class="section-bg wow fadeInUp">
+        <div class="container">
+          <div class="section-header">
+            <h3 class="in-ar">تواصل معنا</h3>
+            <h3 class="in-en">Contact us</h3>
+          </div>
+
+          <div class="row contact-info">
+            <div class="col-md-4">
+              <div class="contact-address">
+                <i class="ion-ios-location-outline"></i>
+                <h3 class="in-ar">العنوان الرئيسي</h3>
+                <h3 class="in-en">Main Address</h3>
+                <address>
+                  <strong class="in-ar"
+                    >الرياض - مكتب الروضة - طريق خريص</strong
+                  >
+                  <strong class="in-en">
+                    Riyadh - Al-Rawda Office - Khurais Road</strong
+                  >
+                </address>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="contact-phone">
+                <i class="ion-ios-telephone-outline"></i>
+                <h3 class="in-ar">أرقام التواصل</h3>
+                <h3 class="in-en">Contact Numbers</h3>
+                <p>
+                  <a href="tel:+966536035824" dir="ltr"
+                    ><strong>+966 53 603 5824</strong></a
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="contact-email">
+                <i class="ion-ios-email-outline"></i>
+                <h3 class="in-ar">البريد الالكتروني</h3>
+                <h3 class="in-en">Email</h3>
+                <p>
+                  <a href="mailto:a.elyan@whitecubes.com.sa"
+                    ><strong>a.elyan@whitecubes.com.sa</strong></a
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 in-ar">
+              <div class="contact-address">
+                <i class="ion-ios-location-outline"></i>
+                <h3>العناوين</h3>
+                <address>جدة - حي السلامة - شارع صاري</address>
+                <address>الخبر– حي الجسر - طريق مجلس التعاون</address>
+                <address>تبوك - حي الريان - شارع عبد الرحمن بن محارب</address>
+                <address>عرعر - حي المساعدية - طريق الملك عبد العزيز</address>
+                <address>دبي - المنخول - طريق الشيخ خليفة بن زايد</address>
+                <address>أبو ظبي - شرق - شارع فاطمة بنت مبارك</address>
+              </div>
+            </div>
+
+            <div class="col-12 in-en">
+              <div class="contact-address">
+                <i class="ion-ios-location-outline"></i>
+                <h3>Addresses</h3>
+                <address>Jeddah - Al-Salamah District - Sari Street</address>
+                <address>Khobar - Al-Jisr District - King Fahd Road</address>
+                <address>
+                  Tabuk - Al-Rayan District - Abdul Rahman Bin Muharib Street
+                </address>
+                <address>
+                  Arar - Al-Musaidiyah District - King Abdulaziz Road
+                </address>
+                <address>
+                  Dubai - Al Mankhool - Sheikh Khalifa Bin Zayed Road
+                </address>
+                <address>Abu Dhabi - East - Fatima Bint Mubarak Street</address>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-md-6">
+              <div class="form h-100 in-ar">
+                <form
+                  role="form"
+                  class="d-flex flex-column h-100"
+                  action="https://formbold.com/s/3Vy40"
+                  method="POST"
+                  id="contactForm"
+                >
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="الاسم"
+                    name="name"
+                  />
+                  <div class="d-flex gap-3 mt-4">
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="بريدك الالكتروني"
+                      name="email"
+                    />
+                    <input
+                      type="number"
+                      class="form-control"
+                      placeholder="رقم الهاتف"
+                      name="phone"
+                    />
+                  </div>
+                  <input
+                    type="text"
+                    class="form-control mt-4"
+                    placeholder="عنوان الرسالة"
+                    name="subject"
+                  />
+                  <textarea
+                    name="message"
+                    class="form-control mt-4 h-100"
+                    placeholder="اكتب رسالتك هنا"
+                  ></textarea>
+                  <button id="contactSubmit" type="submit" class="mt-4 mb-2">
+                    <span>ارسال</span>
+                  </button>
+                </form>
+              </div>
+
+              <div class="form h-100 in-en">
+                <form
+                  role="form"
+                  class="d-flex flex-column h-100"
+                  action="https://formbold.com/s/3Vy40"
+                  method="POST"
+                  id="contactForm"
+                >
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Your name"
+                    name="name"
+                  />
+                  <div class="d-flex gap-3 mt-4">
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="Your email"
+                      name="email"
+                    />
+                    <input
+                      type="number"
+                      class="form-control"
+                      placeholder="Your phone"
+                      name="phone"
+                    />
+                  </div>
+                  <input
+                    type="text"
+                    class="form-control mt-4"
+                    placeholder="Subject"
+                    name="subject"
+                  />
+                  <textarea
+                    name="message"
+                    class="form-control mt-4 h-100"
+                    placeholder="Write your message here"
+                  ></textarea>
+                  <button id="contactSubmit" type="submit" class="mt-4 mb-2">
+                    <span>Send</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3623.992874830862!2d46.782296684999714!3d24.72712488411693!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjTCsDQzJzM3LjciTiA0NsKwNDYnNDguNCJF!5e0!3m2!1sar!2seg!4v1741182740978!5m2!1sar!2seg"
+                width="100%"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- #contact -->
+    </main>
+
+    <!--==========================
+    Footer
+  ============================-->
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div
+              class="col-12 footer-info d-flex justify-content-center align-items-center flex-column m-0"
+            >
+              <h3>
+                <img
+                  loading="lazy"
+                  src="img/logo-white.png"
+                  class="footer-logo"
+                  alt="image"
+                />
+              </h3>
+
+              <h4>
+                All
+                <i class="fa fa-copyright" aria-hidden="true"></i> Copyrights
+                reserved to PWP Marketing Agency
+              </h4>
+
+              <div class="social">
+                <a href=""><i class="fa fa-twitter"></i></a>
+                <a href=""><i class="fa fa-facebook"></i></a>
+                <a href=""><i class="fa fa-google-plus"></i></a>
+                <a href=""><i class="fa fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- #footer -->
+
+    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+    <!-- Uncomment below i you want to use a preloader -->
+    <div id="preloader">
+      <img src="img/white.gif" alt="logo" />
+    </div>
+
+    <script>
+      const showMoreElement = document.querySelector("#portfolio .container");
+      const showMoreBtn = document.querySelector(".show-more");
+      const showMoreBtnSpan = document.querySelector(".show-more span");
+      showMoreBtn.addEventListener("click", () => {
+        showMoreElement.classList.toggle("show-more-height");
+        const currentDir = document.querySelector("html").getAttribute("dir");
+
+        if (showMoreElement.classList.contains("show-more-height")) {
+          if (currentDir === "rtl") {
+            showMoreBtnSpan.textContent = "عرض أقل";
+          } else {
+            showMoreBtnSpan.textContent = "Show less";
+          }
+        } else {
+          if (currentDir === "rtl") {
+            showMoreBtnSpan.textContent = "عرض المزيد";
+          } else {
+            showMoreBtnSpan.textContent = "Show more";
+          }
+          window.scrollTo({
+            top: showMoreElement.clientHeight + 1500,
+            behavior: "smooth",
+          });
+        }
+      });
+    </script>
+
+    <!-- JavaScript Libraries -->
+    <script src="lib/jquery/jquery.min.js"></script>
+    <script src="lib/jquery/jquery-migrate.min.js"></script>
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/superfish/hoverIntent.js"></script>
+    <script src="lib/superfish/superfish.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/touchSwipe/jquery.touchSwipe.min.js"></script>
+    <script src="https://player.vimeo.com/api/player.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
